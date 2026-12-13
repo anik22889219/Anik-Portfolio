@@ -4,69 +4,75 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="style.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@1,500&display=swap" rel="stylesheet">
     <title>Anik Portfolio</title>
+    <style>
+        #first-slide:hover { height: 450px !important; }
+        #secound-slide:hover { overflow: visible !important; height: 450px !important; }
+        .footer a:hover { color: tomato !important; text-decoration: underline !important; }
+        .footer p:hover { color: tomato !important; }
+        .half-width:hover .anik { visibility: visible !important; }
+    </style>
 </head>
 
-<body>
-    <section class="bener">
-        <div class="half-width">
-            <h1>Welcome To</h1>
-            <h1><span class="name">Aminul Hoque Anik</span> World</h1>
+<body style="font-family: 'Poppins', sans-serif; margin: 0;">
+    <section class="bener" style="height: 500px; padding-bottom: 150px; background-image: url(images/top-banner.png); background-repeat: no-repeat; background-position: left top;">
+        <div class="half-width" style="width: 40%; float: left; margin-left: 5%; padding-left: 2%;">
+            <h1 style="font-size: 50px;">Welcome To</h1>
+            <h1 style="font-size: 50px;"><span class="name" style="color: darkorange;">Aminul Hoque Anik</span> World</h1>
             <h3>Build climder and train Stooper</h3>
-            <p>You might saw me jumping, climbing buildings, and stopping trains. But nobody pays me a dime for that
+            <p style="color: dimgray;">You might saw me jumping, climbing buildings, and stopping trains. But nobody pays me a dime for that
                 work. That's why I am learning and mastering web development. I will not stop until I become the Web
                 Development Hero.</p>
             <div>
-                <a class="hire-button" target="_blank" href="https://www.facebook.com/as.anik.7121">HIRE ME</a>
+                <a class="hire-button" target="_blank" href="https://www.facebook.com/as.anik.7121" style="text-decoration: none; background-color: orangered; color: white; font-weight: 700; padding: 10px 40px; border-radius: 7px;">HIRE ME</a>
             </div>
         </div>
 
-        <div class="half-width">
+        <div class="half-width" style="width: 40%; float: left; margin-left: 5%; padding-left: 2%;">
 
-            <img class="hover-on-pic" src="images/1.png" alt="">
-            <span class="anik">Aminul Hoque Anik</span>
+            <img class="hover-on-pic" src="images/1.png" alt="" style="width: 100%;">
+            <span class="anik" style="color: darkorange; padding: 10px; border-radius: 10px; background-color: antiquewhite; font-size: 150%; font-weight: 700; text-shadow: 5px 5px 10px; position: relative; bottom: 30px; left: 30%; visibility: hidden; text-align: center; z-index: 1; font-style: italic;">Aminul Hoque Anik</span>
         </div>
     </section>
 
 
 
-    <section class="secound-bener">
-        <div class="half-width">
-            <img src="images/2.png" alt="">
-            <span class="anik">Aminul Hoque Anik</span>
+    <section class="secound-bener" style="height: 500px; padding-bottom: 150px; background-image: url(images/dream-bg.png); background-position: right bottom; background-repeat: no-repeat; width: 100%;">
+        <div class="half-width" style="width: 40%; float: left; margin-left: 5%; padding-left: 2%;">
+            <img src="images/2.png" alt="" style="width: 100%;">
+            <span class="anik" style="color: darkorange; padding: 10px; border-radius: 10px; background-color: antiquewhite; font-size: 150%; font-weight: 700; text-shadow: 5px 5px 10px; position: relative; bottom: 30px; left: 30%; visibility: hidden; text-align: center; z-index: 1; font-style: italic;">Aminul Hoque Anik</span>
         </div>
 
-        <div class="half-width">
-            <h1>Dream Big</h1>
+        <div class="half-width" style="width: 40%; float: left; margin-left: 5%; padding-left: 2%;">
+            <h1 style="font-size: 50px;">Dream Big</h1>
             <h3>Become a web developer</h3>
-            <p>I already learned the basic HTML and CSS. I can build any simple website. I can even teach my grandma how
+            <p style="color: dimgray;">I already learned the basic HTML and CSS. I can build any simple website. I can even teach my grandma how
                 to make simple website. My goal is to build 3 websites and learn advanced topics.</p>
             <div>
-                <a class="hire-button" target="_blank" href="">DOWNLOAD RESUME</a>
+                <a class="hire-button" target="_blank" href="" style="text-decoration: none; background-color: orangered; color: white; font-weight: 700; padding: 10px 40px; border-radius: 7px;">DOWNLOAD RESUME</a>
             </div>
         </div>
     </section>
 
-    <section class="slide-aera">
+    <section class="slide-aera" style="height: 500px; padding-bottom: 150px; background-image: url(images/exp-bg.png); background-position: left; background-repeat: no-repeat;">
 
-        <h2>EXPERITNCES</h2>
+        <h2 style="font-size: 40px;">EXPERITNCES</h2>
 
-        <div class="half-width" id="first-slide">
-            <h2>Baby Web Developer</h2>
-            <h3>2020-2021 | Programming Hero Learner</h3>
-            <p>They didn't offer me a job. But I made myself as a remove web developer. I made their website and showed
+        <div class="half-width" id="first-slide" style="width: 40%; float: left; margin-left: 5%; padding-left: 2%; box-shadow: 5px 7px 40px gray; height: 80%; border-left: 7px solid tomato; padding: 5px; overflow: hidden;">
+            <h2 style="font-size: 40px;">Baby Web Developer</h2>
+            <h3 style="color: orange;">2020-2021 | Programming Hero Learner</h3>
+            <p style="color: dimgray;">They didn't offer me a job. But I made myself as a remove web developer. I made their website and showed
                 it to them. They liked it. And uploaded the content. It was fun working at Programming Hero.</p>
 
         </div>
 
-        <div class="half-width" id="secound-slide">
-            <h2>Full Stack Web Developer</h2>
-            <h3>2021-Present | Pro Level Developer</h3>
-            <p>I am the master of HTML, CSS and Javascript. I know everything needed to make a website function,
+        <div class="half-width" id="secound-slide" style="width: 40%; float: left; margin-left: 5%; padding-left: 2%; box-shadow: 5px 7px 40px gray; height: 80%; border-left: 7px solid; padding: 5px; border-image: linear-gradient(blue 100%, cyan 100%); border-image-slice: 1; overflow: hidden;">
+            <h2 style="font-size: 40px;">Full Stack Web Developer</h2>
+            <h3 style="color: orange;">2021-Present | Pro Level Developer</h3>
+            <p style="color: dimgray;">I am the master of HTML, CSS and Javascript. I know everything needed to make a website function,
                 efficient. I didn't stop with the web. I went beyond with most popular Javascript framework called Vue
                 JS. I even know the deployment, server and security. I will give you 100% web solution.</p>
         </div>
@@ -74,11 +80,11 @@
 
     </section>
 
-    <footer class="footer">
-        <a href="https://www.facebook.com/">Facebook</a>
-        <a href="https://www.youtube.com/">Youtube</a>
-        <a href="https://www.google.com/maps">Maps</a>
-        <p>This page @ was made by Anik</p>
+    <footer class="footer" style="text-align: center; background-color: black; padding: 40px;">
+        <a href="https://www.facebook.com/" style="text-decoration: none; font-weight: bold; color: white; margin: 20px;">Facebook</a>
+        <a href="https://www.youtube.com/" style="text-decoration: none; font-weight: bold; color: white; margin: 20px;">Youtube</a>
+        <a href="https://www.google.com/maps" style="text-decoration: none; font-weight: bold; color: white; margin: 20px;">Maps</a>
+        <p style="color: aliceblue; margin: 20px;">This page @ was made by Anik</p>
 
     </footer>
 
